@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>İyi ki Doğdun Elif ❤️</title>
+</head>
+<body>
+  <audio id="music" preload="auto">
+    <!-- SARKI_LINKI.mp3 adresini buraya koy -->
+    <source src="" type="audio/mpeg" />
+  </audio>
+
+  <!-- Intro -->
+  <section class="intro" id="intro">
+    <div class="glow"></div>
+    <div class="container">
+      <h1>23 Ağustos… sadece bir tarih değil.</h1>
+      <div class="typed" id="typed"></div>
+      <div class="start">
+        <button class="btn" id="startBtn">Başlat (Müzik + Animasyon)</button>
+        <a class="btn" href="#scene1" style="text-decoration:none">Hikâyeye başla ↓</a>
+      </div>
+      <div class="scroll-indicator">Aşağı kaydır</div>
+    </div>
+  </section>
+
+  <!-- Scene 1: Tanışma -->
+  <section id="scene1">
+    <div class="glow"></div>
+    <div class="container reveal">
+      <span class="chip"><span class="dot"></span> İlk gün</span>
+      <h2 class="title">Seninle ilk sevgili olduğumuz günü hatırlıyor musun?</h2>
+      <div class="card">
+        <img src="img/ilk gece.jpg" alt="İlk Sevgili Olduğumuz Gün" />
+        <div>
+          <p class="lead">En mutlu olduğum geceydi o gece heyecanla telefonu açtım ve dünyalar güzeli kız bana hoşlandığını söylüyordu aşırı mutlu oldum ve bu görselde o akşam ki bir konuşmanın görseli seni çok seviyorum aşkımmm...</p>
+          <p class="lead">İyi ki vardın. İyi ki benim yoluma çıktın.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene 2: Anlar -->
+  <section id="scene2">
+    <div class="glow"></div>
+    <div class="container reveal">
+      <span class="chip"><span class="dot"></span> En sevdiğim anlar</span>
+      <h2 class="title">Bir fotoğraf albümünden daha fazlası.</h2>
+      <p class="lead" style="margin-bottom:1rem">Bu karelerin her biri, aramızdaki o görünmez köprüye birer tuğla. Her baktığımda, mesafeler kısalıyor.</p>
+      <div class="ribbon" id="ribbon">
+        <!-- En az 6-8 foto ekle -->
+        <div class="mom"><img src="img/göz.jpg" alt="Anı 1"><div>Gözler Yalan Söylemez...</div></div>
+        <div class="mom"><img src="img/güzellik.jpg" alt="Anı 2"><div>Güzelliğin yalanı olmaz...</div></div>
+        <div class="mom"><img src="img/ilk gece.jpg" alt="Anı 3"><div>O akşam… unutulmaz.</div></div>
+        <div class="mom2"><img src="img/konuşma.jpg" alt="Anı 4"><div>Sesini duymak yetiyor.</div></div>
+        <div class="mom"><img src="img/küçüklük.jpg" alt="Anı 5"><div>Tatlılık Şaka mı?</div></div>
+        <div class="mom"><img src="img/WhatsApp Görsel 2025-08-21 saat 17.45.49_dce79fdc.jpg" alt="Anı 6"><div>Bir sonraki buluşmaya…</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene 3: Uzak mesafe haritası -->
+  <section id="scene3">
+    <div class="glow"></div>
+    <div class="container reveal">
+      <span class="chip"><span class="dot"></span> Mesafeler haritada</span>
+      <h2 class="title">İki şehir, tek ritim.</h2>
+      <div class="mapWrap">
+        <canvas id="map"></canvas>
+        <div class="cities" id="cities"></div>
+      </div>
+      <p class="lead" style="margin-top:1rem">Haritada çizgi uzun olabilir; ama kalbimdeki yol hep kısaydı: <strong><span id="nameA"></span></strong> → <strong><span id="nameB"></span></strong>.</p>
+    </div>
+  </section>
+
+  <!-- Scene 4: Gelecek / Güneş doğumu -->
+  <section id="scene4">
+    <div class="glow"></div>
+    <div class="container reveal">
+      <span class="chip"><span class="dot"></span> Bir gün</span>
+      <h2 class="title">Aynı şehirde uyanacağımız sabaha…</h2>
+      <div class="sunrise">
+        <div class="sky">
+          <div class="sun"></div>
+          <p class="lead" style="text-align:center; padding:1rem; max-width:700px">Bir gün sabaha aynı evde yanyana gülümseyerek sarılıp öperek uyanacağız inşallah bebeğim benimm💘</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Finale -->
+  <section id="finale" class="finale">
+    <canvas id="confetti"></canvas>
+    <div class="container reveal">
+      <h2>İyi ki doğdun <span id="herName">Elifimmm</span> ❤️</h2>
+      <p> Sesin, gülüşün, sabrın… Her şeyinle iyi ki varsın. Nice senelere, birlikte. </p>
+      <div class="signature">— <span id="myName">(Arda)</span></div>
+      <div style="margin-top:1rem"><a href="#intro" class="btn" style="text-decoration:none">Başa dön</a></div>
+    </div>
+  </section>
+
+<audio id="bg-music" src="Duman - Senden Daha Guzel.mp3"></audio>
+
+<script src="app.js"></script>
+
+</body>
+</html>

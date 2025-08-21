@@ -1,0 +1,73 @@
+    :root{
+      --rose:#ff4f81;--rose-deep:#ff0066;--bg:#0b0b12;--muted:#c6c6d3;--card:#141420;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:#fff; overflow-y: auto; scroll-behavior:smooth}
+
+    /* Fullpage sections */
+    section{min-height:100dvh; display:flex; align-items:center; justify-content:center; padding:6rem 1.25rem; position:relative}
+    .container{width:min(1050px, 92vw); margin:auto}
+
+    /* Intro */
+    .intro{background: radial-gradient(1200px 800px at 50% -10%, #24182a 0, #0b0b12 60%)}
+    .intro h1{font-size:clamp(2rem, 5vw, 3.25rem); line-height:1.2; margin:0 0 1rem; text-align:center}
+    .typed{font-size: clamp(1.1rem, 2.7vw, 1.6rem); color: var(--muted); text-align:center; min-height:3.2rem}
+    .start{display:flex; gap:.75rem; justify-content:center; margin-top:1.25rem}
+    .btn{background:var(--rose); color:#fff; border:none; padding:.9rem 1.15rem; border-radius:999px; font-weight:700; cursor:pointer; box-shadow:0 10px 30px rgba(255,79,129,.25); transition:.25s transform, .25s opacity}
+    .btn:hover{transform:translateY(-2px)}
+    .scroll-indicator{position:absolute; bottom:1.25rem; left:50%; transform:translateX(-50%); font-size:.9rem; color:#a9a9b8; opacity:.8}
+
+    /* Overlay BG (her sahnede hafif parıltı) */
+    .glow{position:absolute; inset:0; pointer-events:none; background: radial-gradient(500px 400px at var(--gx,50%) var(--gy,30%), rgba(255,79,129,.14), transparent 60%)}
+
+    /* Scene headings */
+    .title{font-size:clamp(1.6rem,4vw,2.2rem); margin:.2rem 0 1rem; color:#fff; text-align:left}
+    .lead{color:#e9e9f4cc; font-size:1.05rem}
+
+    /* Scene: Tanışma */
+    .card{background: linear-gradient(180deg, #19192a, #0f0f19); border:1px solid #292943; border-radius:22px; padding:1.25rem; display:grid; grid-template-columns: 1fr 1.2fr; gap:1rem; box-shadow: 0 20px 60px rgba(10,10,30,.35)}
+    .card img{width:100%; height:100%; object-fit:cover; border-radius:16px}
+    .chip{display:inline-flex; align-items:center; gap:.5rem; padding:.4rem .8rem; border-radius:999px; border:1px solid #2b2b48; color:#cfd; background:#11121e}
+    .chip .dot{width:.55rem;height:.55rem;background:var(--rose); border-radius:50%}
+    @media (max-width:900px){.card{grid-template-columns:1fr;}}
+
+    /* Moments ribbon */
+    .ribbon{display:flex; gap:12px; overflow-x:auto; padding-bottom:6px; scrollbar-width:thin}
+    .mom{min-width:270px; background:#121224; border:1px solid #262642; border-radius:18px; padding:.75rem}
+    .mom img{width:100%; aspect-ratio: 4/3; object-fit:cover; border-radius:14px; margin-bottom:.5rem; }
+    .mom2 img{
+        width: 200px;
+        height: 200px;
+        background:#121224;
+        border: solid #262642;
+        border-radius: 18px;
+        padding: .75rem;
+        aspect-ratio: 4/3;
+        object-fit: contain;
+        min-width:270px;
+        margin-bottom: .5rem;
+    }
+
+    /* Map scene */
+    .mapWrap{background:#0d0f1e; border:1px solid #23254a; border-radius:22px; padding:1rem; position:relative}
+    canvas#map{width:100%; height:min(60vh,520px); display:block; background: radial-gradient(800px 400px at 50% 20%, #161832 0, #0b0d1a 55%)}
+    .cities{position:absolute; top:12px; right:12px; display:flex; gap:.5rem; flex-wrap:wrap}
+    .tag{background:#121326; border:1px solid #2a2c53; padding:.35rem .7rem; border-radius:999px; font-size:.85rem; color:#e7e7ff}
+
+    /* Sunrise / future */
+    .sunrise{border-radius:22px; overflow:hidden; border:1px solid #21213f}
+    .sky{height:min(60vh,520px); display:grid; place-items:center; background: linear-gradient(180deg, #030314 0%, #1c1c3a 60%); position:relative}
+    .sun{position:absolute; bottom:-120px; width:240px; height:240px; background: radial-gradient(circle at 50% 50%, #ffdda1, #ff7c7c, #ff4f81 70%, rgba(255,79,129,0) 72%); border-radius:50%; filter: blur(10px); animation: rise 9s ease-in-out infinite}
+    @keyframes rise{ 0%{ transform: translateY(10px); opacity:.4 } 45%{ transform: translateY(-40vh); opacity:1 } 100%{ transform: translateY(10px); opacity:.4 } }
+
+    /* Finale */
+    .finale{display:grid; place-items:center; text-align:center}
+    .finale h2{font-size:clamp(2rem,5vw,3rem); margin:.5rem 0 0}
+    .finale p{color:#e5e5f7; max-width:700px; margin:.5rem auto 1rem}
+    .signature{font-weight:700; letter-spacing:.5px; color:#ffdce8}
+    #confetti{position:fixed; inset:0; pointer-events:none}
+
+    /* Section reveal */
+    .reveal{opacity:0; transform: translateY(16px); transition: .7s ease}
+    .reveal.show{opacity:1; transform:none}
